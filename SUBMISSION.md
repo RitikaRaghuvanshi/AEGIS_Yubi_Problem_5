@@ -3,7 +3,7 @@
 **Candidate Name:** Ritika Raghuvanshi  
 **Institution & Roll Identifier:** VIT Bhopal | [23BAI11019]  
 **GitHub Repository Link:** [https://github.com/RitikaRaghuvanshi/AEGIS_Yubi_Problem_5]  
-**Target Commit Hash:** [313968e]
+**Target Commit Hash:** [5642747]
 
 ## 1. Problem Definition
 Build a multi-agent system that continuously manages 50 distinct client accounts over a simulated two-year horizon, with zero compliance breaches and zero unsuitable trades. Every account has an individualized investment mandate.
